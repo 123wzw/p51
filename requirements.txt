@@ -1,0 +1,8 @@
+redis==5.0.1
+pika==1.3.2
+requests==2.31.0
+bitarray==2.9.2
+mmh3==4.0.1
+flask==3.0.0
+lxml==4.9.3
+beautifulsoup4==4.12.2
